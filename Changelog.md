@@ -33,7 +33,7 @@
   * Bug Fix - [Issue 96](/jakepaulus/collate-network/issues/96): subnet search results don't link to subnet change form
   * Bug Fix - [Issue 106](/jakepaulus/collate-network/issues/106): "Onclick" events (AJAX links) shouldn't bring you to the top of the current page when clicked
   * Bug Fix - [Issue 107](/jakepaulus/collate-network/issues/107): IP utilization math for subnets is incorrect
-  * Bug Fix - [Issue 110](/jakepaulus/collate-network/issues/110: Mask validation doesn't work on 64-bit systems
+  * Bug Fix - [Issue 110](/jakepaulus/collate-network/issues/110): Mask validation doesn't work on 64-bit systems
 
 ### 2.0 ###
   * Enhancement - [Issue 76](/jakepaulus/collate-network/issues/76): Allow longer subnet names and allow subnet name duplicates
