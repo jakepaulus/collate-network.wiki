@@ -4,6 +4,7 @@
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
   * Bug Fix - [Issue 120](/jakepaulus/collate-network/issues/120): Add acl broken in firefox
   * Bug Fix - [Issue 124](/jakepaulus/collate-network/issues/124): Logs don't truncate
+  * Bug Fix - [Issue 126](/jakepaulus/collate-network/issues/126): Update documentation link
 
 ### 2.2.1 ###
   * Bug Fix - [Issue 116](/jakepaulus/collate-network/issues/116): block search sorting is broken
