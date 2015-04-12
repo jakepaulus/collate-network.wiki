@@ -1,6 +1,6 @@
 # Changelog #
 
-### To be decided ###
+### 2.3 ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
   * Bug Fix - [Issue 118](/jakepaulus/collate-network/issues/118): stale scan toggle button should not show a plain-text error when not authorized
   * Bug Fix - [Issue 120](/jakepaulus/collate-network/issues/120): Add acl broken in firefox
