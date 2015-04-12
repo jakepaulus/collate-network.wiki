@@ -2,7 +2,9 @@
 
 ### To be decided ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
+  * Bug Fix - [Issue 118](/jakepaulus/collate-network/issues/118): stale scan toggle button should not show a plain-text error when not authorized
   * Bug Fix - [Issue 120](/jakepaulus/collate-network/issues/120): Add acl broken in firefox
+  * Bug Fix - [Issue 122](/jakepaulus/collate-network/issues/122): Block name update should be case-sensitive
   * Bug Fix - [Issue 124](/jakepaulus/collate-network/issues/124): Logs don't truncate
   * Bug Fix - [Issue 126](/jakepaulus/collate-network/issues/126): Update documentation link
 
