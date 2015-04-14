@@ -1,5 +1,8 @@
 # Changelog #
 
+### TBD ###
+  * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
+
 ### 2.3 ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
   * Bug Fix - [Issue 118](/jakepaulus/collate-network/issues/118): stale scan toggle button should not show a plain-text error when not authorized
