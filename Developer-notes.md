@@ -3,4 +3,4 @@
  * we call rowCount() in the PDO API for SELECT queries. These would need to be replaced by additional "select count(*) ..." queries.
 
 ### Known issues that might make this application not work properly on Windows:
- * install.php checks for PHP 5.1. On Windows, inet_pton() and inet_ntop() weren't added until 5.3
+ * install.php checks for PHP 5.1. On Windows, inet_pton() and inet_ntop() weren't added until 5.3 in the Windows build of PHP
