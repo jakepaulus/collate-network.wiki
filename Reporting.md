@@ -32,7 +32,6 @@ select INET_NTOA(CAST(subnets.start_ip & 0xFFFFFFFF as UNSIGNED)) as subnet,
 ## top 10 subnets with most stale addresses as a percentage of the subnet size ##
 ```
 -- where subnet size is larger than 100 usable addresses
--- (uses ACLs)
 select INET_NTOA(CAST(subnets.start_ip & 0xFFFFFFFF as UNSIGNED)) as subnet,
  CAST(subnets.end_ip & 0xFFFFFFFF as UNSIGNED) - CAST(subnets.start_ip & 0xFFFFFFFF as UNSIGNED) - 1 as usable_ips, 
  count(statics.subnet_id) as stale_ip_count,
@@ -66,3 +65,27 @@ select INET_NTOA(CAST(subnets.start_ip & 0xFFFFFFFF as UNSIGNED)) as subnet,
  group by subnets.id
  ORDER BY stale_ip_percent DESC LIMIT 10;
 ```
+
+## How many statics might discovery scan? ##
+First find subnet_space
+```
+SELECT SUM(
+CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-
+CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)
+) AS subnet_space FROM subnets;
+```
+
+Now find acl space
+```
+SELECT SUM( 
+CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-
+CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)
+) AS acl_space FROM acl;
+```
+
+Now find static_count
+```
+SELECT count(*) as static_count from statics;
+```
+
+Now do subnet_space - acl_space - static_count in your calculator.
