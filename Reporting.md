@@ -67,25 +67,10 @@ select INET_NTOA(CAST(subnets.start_ip & 0xFFFFFFFF as UNSIGNED)) as subnet,
 ```
 
 ## How many statics might discovery scan? ##
-First find subnet_space
 ```
-SELECT SUM(
-CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-
-CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)
-) AS subnet_space FROM subnets;
+SELECT
+(SELECT SUM(CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)) FROM subnets) AS subnet_space,
+(SELECT SUM(CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)) FROM acl) AS acl_space,
+(SELECT count(*) from statics) as static_count,
+(SELECT subnet_space-acl_space-static_count) AS total_unused_statics;
 ```
-
-Now find acl space
-```
-SELECT SUM( 
-CAST(end_ip & 0xFFFFFFFF AS UNSIGNED)-
-CAST(start_ip & 0xFFFFFFFF AS UNSIGNED)
-) AS acl_space FROM acl;
-```
-
-Now find static_count
-```
-SELECT count(*) as static_count from statics;
-```
-
-Now do subnet_space - acl_space - static_count in your calculator.
