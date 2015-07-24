@@ -108,3 +108,9 @@ Here's an example of what a CSV file might contain
 'acl','DHCP','10.251.0.50','10.251.0.150'
 'static','Printer-01','10.251.1.151','Desktop Support','This is the printer near the break room'
 ```
+
+Note: Empty fields must be represented in the CSV file. For example, a subnet row with and without a note.
+```
+'subnet','test block','3rd floor staff','172.16.15.0/24','staff users on the third floor'
+'subnet','test block','4th floor staff','172.16.16.0/24',''
+```
