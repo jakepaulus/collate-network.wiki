@@ -6,8 +6,8 @@
   * Enhancement - [Issue 138](/jakepaulus/collate-network/issues/138) - Need better error for acl validation
   * Enhancement - [Issue 139](/jakepaulus/collate-network/issues/139) - Stop logging "Static IP Reservation form accessed"
   * Bug Fix - [Issue 130](/jakepaulus/collate-network/issues/130) - Advanced searches with date selection are broken
+  * Bug fix - [Issue 133](/jakepaulus/collate-network/issues/133) - PHP Warning: calling date() without setting the default time zone
   * Bug fix - [Issue 137](/jakepaulus/collate-network/issues/137) - subnet search with full mask fails
-  * 
 
 ### 2.3 ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
