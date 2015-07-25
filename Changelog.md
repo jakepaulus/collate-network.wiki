@@ -3,8 +3,11 @@
 ### TBD ###
   * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
   * Enhancement - [Issue 129](/jakepaulus/collate-network/issues/129) - Enhancements to install.php
+  * Enhancement - [Issue 138](/jakepaulus/collate-network/issues/138) - Need better error for acl validation
+  * Enhancement - [Issue 139](/jakepaulus/collate-network/issues/139) - Stop logging "Static IP Reservation form accessed"
   * Bug Fix - [Issue 130](/jakepaulus/collate-network/issues/130) - Advanced searches with date selection are broken
   * Bug fix - [Issue 137](/jakepaulus/collate-network/issues/137) - subnet search with full mask fails
+  * 
 
 ### 2.3 ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
