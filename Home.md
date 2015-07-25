@@ -41,6 +41,8 @@ If this is an upgrade, the necessary changes will be made to your database as so
 
 If you're already up to date, a message is displayed that says there's nothing to do.
 
+Note: time stamps in logs are in the time zone PHP guesses the server uses. You can control this in your php.ini. See http://php.net/manual/en/datetime.configuration.php#ini.date.timezone
+
 ## Security ##
 
 #### Authentication ####
