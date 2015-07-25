@@ -7,6 +7,7 @@
   * Enhancement - [Issue 139](/jakepaulus/collate-network/issues/139) - Stop logging "Static IP Reservation form accessed"
   * Bug Fix - [Issue 130](/jakepaulus/collate-network/issues/130) - Advanced searches with date selection are broken
   * Bug fix - [Issue 133](/jakepaulus/collate-network/issues/133) - PHP Warning: calling date() without setting the default time zone
+  * Bug fix - [Issue 135](/jakepaulus/collate-network/issues/135) - bulk import should handle empty rows
   * Bug fix - [Issue 137](/jakepaulus/collate-network/issues/137) - subnet search with full mask fails
 
 ### 2.3 ###
