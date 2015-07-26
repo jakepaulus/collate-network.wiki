@@ -3,12 +3,13 @@
 ### TBD ###
   * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
   * Enhancement - [Issue 129](/jakepaulus/collate-network/issues/129) - Enhancements to install.php
+  * Enhancement - [Issue 132](/jakepaulus/collate-network/issues/132) - Move to PDO_MySQL to replace ext/mysql
   * Enhancement - [Issue 138](/jakepaulus/collate-network/issues/138) - Need better error for acl validation
   * Enhancement - [Issue 139](/jakepaulus/collate-network/issues/139) - Stop logging "Static IP Reservation form accessed"
   * Bug Fix - [Issue 130](/jakepaulus/collate-network/issues/130) - Advanced searches with date selection are broken
-  * Bug fix - [Issue 133](/jakepaulus/collate-network/issues/133) - PHP Warning: calling date() without setting the default time zone
-  * Bug fix - [Issue 135](/jakepaulus/collate-network/issues/135) - bulk import should handle empty rows
-  * Bug fix - [Issue 137](/jakepaulus/collate-network/issues/137) - subnet search with full mask fails
+  * Bug Fix - [Issue 133](/jakepaulus/collate-network/issues/133) - PHP Warning: calling date() without setting the default time zone
+  * Bug Fix - [Issue 135](/jakepaulus/collate-network/issues/135) - bulk import should handle empty rows
+  * Bug Fix - [Issue 137](/jakepaulus/collate-network/issues/137) - subnet search with full mask fails
 
 ### 2.3 ###
   * Enhancement - [Issue 123](/jakepaulus/collate-network/issues/123) - static search with no results should return subnet search result
