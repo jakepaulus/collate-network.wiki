@@ -1,6 +1,6 @@
 # Changelog #
 
-### TBD ###
+### 2.4 ###
   * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
   * Enhancement - [Issue 129](/jakepaulus/collate-network/issues/129) - Enhancements to install.php
   * Enhancement - [Issue 132](/jakepaulus/collate-network/issues/132) - Move to PDO_MySQL to replace ext/mysql
