@@ -35,9 +35,11 @@ Installing this program is a two-part process.
 Once the files have been uploaded, browse to the install.php file on your
 webserver with any web browser.
 
+Verify the health checks pass, then click install.
+
 If this is a new installation, the necessary tables and settings will be uploaded.
 
-If this is an upgrade, the necessary changes will be made to your database as soon as you browse to this page.
+If this is an upgrade, the necessary changes will be made to your database when you click install.
 
 If you're already up to date, a message is displayed that says there's nothing to do.
 
