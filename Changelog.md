@@ -1,5 +1,8 @@
 # Changelog #
 
+### TBD ###
+  * Bug Fix - [Issue 146](/jakepaulus/collate-network/issues/146) - Subnet search in Allocate Subnet is broken
+
 ### 2.4 ###
   * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
   * Enhancement - [Issue 129](/jakepaulus/collate-network/issues/129) - Enhancements to install.php
