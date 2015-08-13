@@ -1,6 +1,7 @@
 # Changelog #
 
 ### TBD ###
+  * Bug Fix - [Issue 145](/jakepaulus/collate-network/issues/145) - Stale Hosts and Discovered Hosts links in Control Panel are incorrect
   * Bug Fix - [Issue 146](/jakepaulus/collate-network/issues/146) - Subnet search in Allocate Subnet is broken
 
 ### 2.4 ###
