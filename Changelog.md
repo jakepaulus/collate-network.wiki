@@ -8,6 +8,7 @@
   * Bug Fix - [Issue 145](/jakepaulus/collate-network/issues/145) - Stale Hosts and Discovered Hosts links in Control Panel are incorrect
   * Bug Fix - [Issue 146](/jakepaulus/collate-network/issues/146) - Subnet search in Allocate Subnet is broken
   * Bug Fix - [Issue 147](/jakepaulus/collate-network/issues/147) - Static IP Search yields no results when broadcast address is used as search input with a mask
+  * Bug Fix - [Issue 149](/jakepaulus/collate-network/issues/149) - cron jobs fail to start when pwd isn't the script directory
 
 ### 2.4 ###
   * Enhancement - [Issue 115](/jakepaulus/collate-network/issues/115) - Tidied up HTML and implemented HTML5 client-side input validation
